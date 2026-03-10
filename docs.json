@@ -1,7 +1,7 @@
 {
   "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
-  "name": "Mint Starter Kit",
+  "name": "NightingaleInk 文档",
   "colors": {
     "primary": "#16A34A",
     "light": "#07C983",
@@ -14,9 +14,18 @@
         "tab": "Guides",
         "groups": [
           {
-            "group": "Getting started",
+            "group": "用户文档",
             "pages": [
               "index",
+              "help/getting-started",
+              "help/modules",
+              "help/workflow",
+              "help/credits"
+            ]
+          },
+          {
+            "group": "Getting started",
+            "pages": [
               "quickstart",
               "development"
             ]
